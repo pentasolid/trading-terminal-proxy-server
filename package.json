@@ -1,0 +1,38 @@
+{
+  "name": "@trading-terminal/proxy-server",
+  "version": "1.0.0",
+  "description": "Proxy server for cryptocurrency exchange API connections using CCXT",
+  "type": "module",
+  "main": "server/proxy-server.js",
+  "scripts": {
+    "start": "node server/proxy-server.js",
+    "dev": "nodemon server/proxy-server.js"
+  },
+  "keywords": [
+    "trading",
+    "cryptocurrency",
+    "exchange",
+    "ccxt",
+    "proxy",
+    "binance",
+    "coinbase",
+    "kraken",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@trading-terminal/request-signer": "file:../trading-terminal-request-signer",
+    "ccxt": "^4.2.25",
+    "cors": "^2.8.6",
+    "express": "^4.22.1",
+    "helmet": "^7.2.0",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
